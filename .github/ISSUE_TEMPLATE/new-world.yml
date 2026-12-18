@@ -1,0 +1,18 @@
+name: 🌍 Propose a new world
+description: Suggest a new learning world, such as Chef's World or Astronomer's World.
+title: "[World] "
+labels: ["new-world"]
+body:
+  - type: input
+    id: name
+    attributes: { label: World name, placeholder: "Chef's World" }
+    validations: { required: true }
+  - type: textarea
+    id: context
+    attributes: { label: 🔍 Contextual learning ideas, description: "Which real objects would teach what?" }
+  - type: textarea
+    id: lessons
+    attributes: { label: 🖐 Hands-on lesson ideas, description: "Which skills could learners practice?" }
+  - type: textarea
+    id: safety
+    attributes: { label: 🩺 Safety and expert review, description: "Does this world need review by a professional?" }

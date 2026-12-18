@@ -1,0 +1,24 @@
+name: ✍️ Share content (no Git needed)
+description: Send us knowledge or a lesson and we will package it for you.
+title: "[Content] "
+labels: ["contribution"]
+body:
+  - type: input
+    id: world
+    attributes: { label: World, placeholder: "piano" }
+    validations: { required: true }
+  - type: dropdown
+    id: mode
+    attributes: { label: Mode, options: ["🔍 Contextual learning", "🖐 Hands-on lesson"] }
+    validations: { required: true }
+  - type: textarea
+    id: content
+    attributes: { label: Content, description: "The explanation or the ordered steps. Markdown welcome." }
+    validations: { required: true }
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I own or have permission to share everything I attach, and agree to the CC BY 4.0 content license.
+          required: true

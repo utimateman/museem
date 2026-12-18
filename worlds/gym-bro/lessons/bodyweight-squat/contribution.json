@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "world": {
+    "id": "gym-bro",
+    "name": "Gym Bro's World"
+  },
+  "mode": "lesson",
+  "contributor": "Example contributor",
+  "rights_confirmed": true,
+  "created_at": "2026-12-18T00:00:00Z",
+  "review": {
+    "status": "needs-expert-review",
+    "safety_notes": "Exercise content: needs review by a certified trainer or physiotherapist before public release."
+  },
+  "lesson": {
+    "title": "Your first bodyweight squat",
+    "objective": "Squat to a comfortable depth with heels down and knees tracking over the toes.",
+    "difficulty": "Beginner",
+    "duration": 8,
+    "required": [
+      "Clear floor space"
+    ],
+    "prerequisites": "Able to stand up from a chair without using your hands.",
+    "safety": "Stop if you feel pain. Go only as deep as is comfortable. Skip this lesson if you have a knee, hip or back injury unless a professional has cleared you.",
+    "steps": [
+      {
+        "title": "Set your stance",
+        "instruction": "Stand tall with your feet about shoulder-width apart, toes turned out slightly. Reach your arms forward for balance.",
+        "guidance": "Show foot markers on the floor at shoulder width.",
+        "success": "Weight spread across the whole foot; you can wiggle your toes.",
+        "mistakes": "Feet too narrow, or weight only on the toes.",
+        "primary": [
+          {
+            "path": "media/step-1/primary/1-stance.svg",
+            "name": "1-stance.svg",
+            "type": "image/svg+xml",
+            "bytes": 1014,
+            "alt": "Side view: standing tall, feet shoulder-width apart, arms forward."
+          }
+        ],
+        "side": [],
+        "pov": []
+      },
+      {
+        "title": "Sit back and stand up",
+        "instruction": "Push your hips back and bend your knees as if sitting into a chair. Keep your chest up and heels down, then drive through your feet to stand.",
+        "guidance": "Track the knees; cue \"knees out\" if they move inward.",
+        "success": "Heels stay down and knees point the same way as the toes for 5 slow reps.",
+        "mistakes": "Knees caving inward, heels lifting, rounding the lower back.",
+        "primary": [
+          {
+            "path": "media/step-2/primary/1-front.svg",
+            "name": "1-front.svg",
+            "type": "image/svg+xml",
+            "bytes": 923,
+            "alt": "Front view: knees point the same way as the toes."
+          }
+        ],
+        "side": [
+          {
+            "path": "media/step-2/side/1-bottom.svg",
+            "name": "1-bottom.svg",
+            "type": "image/svg+xml",
+            "bytes": 1042,
+            "alt": "Side view at the bottom: hips back, knees over toes, heels down."
+          }
+        ],
+        "pov": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "keyboard",
+  "name": "Piano keyboard",
+  "aliases": [
+    "keys"
+  ],
+  "description": "The 88 (or fewer) black and white keys; each key plays one pitch."
+}

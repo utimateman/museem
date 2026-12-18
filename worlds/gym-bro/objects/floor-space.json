@@ -1,0 +1,8 @@
+{
+  "id": "floor-space",
+  "name": "Clear floor space",
+  "aliases": [
+    "mat"
+  ],
+  "description": "About 2 × 2 m of flat, non-slip floor with nothing to trip over."
+}

@@ -1,0 +1,13 @@
+name: 🐛 Report a mistake
+description: Something is wrong, unclear or unsafe in a world.
+title: "[Fix] "
+labels: ["bug"]
+body:
+  - type: input
+    id: path
+    attributes: { label: Where, placeholder: "worlds/gym-bro/lessons/bodyweight-squat" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What is wrong?, description: "Include sources if it is a factual error." }
+    validations: { required: true }

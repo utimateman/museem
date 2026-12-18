@@ -1,0 +1,9 @@
+{
+  "id": "sustain-pedal",
+  "name": "Sustain pedal",
+  "aliases": [
+    "damper pedal",
+    "right pedal"
+  ],
+  "description": "The right-most pedal on most pianos; lifts the dampers so strings keep sounding."
+}

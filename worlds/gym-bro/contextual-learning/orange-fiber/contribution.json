@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "world": {
+    "id": "gym-bro",
+    "name": "Gym Bro's World"
+  },
+  "mode": "context",
+  "contributor": "Example contributor",
+  "rights_confirmed": true,
+  "created_at": "2026-12-18T00:00:00Z",
+  "review": {
+    "status": "needs-expert-review",
+    "safety_notes": "Nutrition content: needs review by a registered dietitian before public release."
+  },
+  "sources": [
+    {
+      "title": "USDA FoodData Central",
+      "url": "https://fdc.nal.usda.gov/",
+      "note": "Raw orange vs. orange juice, fiber per serving."
+    }
+  ],
+  "objects": [
+    {
+      "kind": "existing",
+      "object_id": "orange",
+      "object": "Orange",
+      "description": "A whole orange held up to the camera.",
+      "topic": "Why a whole orange beats a glass of juice",
+      "domain": "Nutrition",
+      "knowledge": "A medium orange has about 3 g of fiber; a cup of orange juice has well under 1 g, because juicing leaves most of the fiber behind in the pulp and peel.",
+      "anchor": "Orange",
+      "interaction": "Hold the orange up to the camera. The outline turns green and the gym bro says: \"Good choice, bro. High in fiber!\"",
+      "reference": [],
+      "media": []
+    }
+  ]
+}

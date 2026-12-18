@@ -1,0 +1,18 @@
+{
+  "id": "gym-bro",
+  "name": "Gym Bro's World",
+  "status": "live",
+  "summary": "Food and training knowledge from a loud, friendly gym bro: what fuels you, what crashes you, and how to move well.",
+  "modes": [
+    "context",
+    "lesson"
+  ],
+  "devices": [
+    "phone-camera",
+    "glasses-camera"
+  ],
+  "maintainers": [
+    "MUSEEM core team"
+  ],
+  "safety": "Health, nutrition and exercise content is educational only and needs expert review before public release."
+}

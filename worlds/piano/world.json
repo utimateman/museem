@@ -1,0 +1,18 @@
+{
+  "id": "piano",
+  "name": "Pianist's World",
+  "status": "live",
+  "summary": "Discover piano components, sound and music theory; practice chords, melodies and finger placement.",
+  "modes": [
+    "context",
+    "lesson"
+  ],
+  "devices": [
+    "phone-camera",
+    "glasses-camera",
+    "haptic-glove"
+  ],
+  "maintainers": [
+    "MUSEEM core team"
+  ]
+}

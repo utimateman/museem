@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "world": {
+    "id": "piano",
+    "name": "Pianist's World"
+  },
+  "mode": "context",
+  "contributor": "Example contributor",
+  "rights_confirmed": true,
+  "created_at": "2026-12-18T00:00:00Z",
+  "review": {
+    "status": "approved"
+  },
+  "objects": [
+    {
+      "kind": "existing",
+      "object_id": "sustain-pedal",
+      "object": "Sustain pedal",
+      "description": "",
+      "topic": "How the sustain pedal works",
+      "domain": "Music theory, Physics",
+      "knowledge": "The sustain pedal lifts the dampers on an acoustic piano, allowing strings to continue vibrating after the keys are released.",
+      "anchor": "Sustain pedal",
+      "interaction": "Play a note with and without pressing the sustain pedal. Listen for the difference.",
+      "reference": [],
+      "media": []
+    }
+  ]
+}
